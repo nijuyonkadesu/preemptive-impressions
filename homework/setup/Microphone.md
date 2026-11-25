@@ -60,6 +60,9 @@ Maintain the same level of volume, high to low, and low to high. Not killing you
 
 # Linux Setup
 
+> [!TIP]
+> Auto gain control is a sin, and have it disabled: `chrome://flags/#enable-webrtc-allow-input-volume-adjustment` - it in most cases spoil your sw setup.
+
 > [!WARNING]
 > ALSA by applieds a huge gain (+21db) when I increased input volume from system settings, so run `alsamixer` and press `F6`, find your microphone, use tab, go to capture, and reduce the gain to +0. Set the microphone knob to 100%, and adjust your carla plugin gains accordingly
 
